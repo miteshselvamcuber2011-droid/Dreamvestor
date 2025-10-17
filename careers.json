@@ -1,0 +1,402 @@
+ [
+  {
+    "name": "General Practitioner (Doctor)",
+    "field": "Healthcare & Medicine",
+    "salary_range": "₹6-25 LPA",
+    "popularity": "High",
+    "description": "General Practitioners diagnose and treat common illnesses, provide preventive care and referrals to specialists.",
+    "roadmap": ["Complete MBBS", "Pass licensing exams and internship", "Work in clinics/hospitals or start private practice"]
+  },
+  {
+    "name": "School Sports Coordinator",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-8 LPA",
+    "popularity": "Medium",
+    "description": "Organises school sports programs, coaches students and manages competitions and training schedules.",
+    "roadmap": ["Degree in physical education or sports management", "Gain experience coaching at schools", "Manage programs and coordinate events"]
+  },
+  {
+    "name": "Embedded Software Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹4-25 LPA",
+    "popularity": "High",
+    "description": "Develops firmware and low-level software for hardware devices and embedded systems.",
+    "roadmap": ["Earn degree in Electronics/CS", "Learn C/C++ and embedded systems", "Work on device firmware and hardware integration"]
+  },
+  {
+    "name": "Game Developer",
+    "field": "Technology & IT",
+    "salary_range": "₹4-30 LPA",
+    "popularity": "High",
+    "description": "Designs and develops video games using game engines and programming languages.",
+    "roadmap": ["Learn game engines (Unity/Unreal)", "Master C#/C++ and game design principles", "Build and publish games or join a studio"]
+  },
+  {
+    "name": "Mobile App Developer (iOS)",
+    "field": "Technology & IT",
+    "salary_range": "₹4-22 LPA",
+    "popularity": "High",
+    "description": "Builds iOS applications using Swift/Objective-C and Apple development tools.",
+    "roadmap": ["Learn Swift and iOS SDK", "Build sample apps and study App Store guidelines", "Publish apps and improve with user feedback"]
+  },
+  {
+    "name": "Mobile App Developer (Android)",
+    "field": "Technology & IT",
+    "salary_range": "₹4-22 LPA",
+    "popularity": "High",
+    "description": "Develops Android applications using Kotlin/Java and Android SDK.",
+    "roadmap": ["Learn Kotlin/Java and Android SDK", "Build and test apps on multiple devices", "Publish on Play Store and iterate"]
+  },
+  {
+    "name": "Frontend Developer",
+    "field": "Technology & IT",
+    "salary_range": "₹3-18 LPA",
+    "popularity": "High",
+    "description": "Implements web app user interfaces using HTML, CSS, JavaScript and modern frameworks.",
+    "roadmap": ["Master HTML/CSS/JavaScript", "Learn frameworks like React/Vue/Angular", "Build responsive UIs and optimize for performance"]
+  },
+  {
+    "name": "Backend Developer",
+    "field": "Technology & IT",
+    "salary_range": "₹4-25 LPA",
+    "popularity": "High",
+    "description": "Creates server-side logic, databases and APIs to power applications.",
+    "roadmap": ["Learn server-side languages (Node/Python/Java)", "Design databases and REST/GraphQL APIs", "Implement scalable services and testing"]
+  },
+  {
+    "name": "Software Developer (Full-Stack)",
+    "field": "Technology & IT",
+    "salary_range": "₹5-25 LPA",
+    "popularity": "High",
+    "description": "Works across front-end and back-end to build end-to-end web applications.",
+    "roadmap": ["Learn front-end and back-end technologies", "Build full projects and deployment pipelines", "Master debugging, testing and DevOps basics"]
+  },
+  {
+    "name": "Cycling Coach",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-10 LPA",
+    "popularity": "Medium",
+    "description": "Coaches cyclists on technique, training plans and competition preparation.",
+    "roadmap": ["Gain cycling experience and certifications", "Design training programs", "Coach athletes and manage performance tracking"]
+  },
+  {
+    "name": "Athletics Coach",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-10 LPA",
+    "popularity": "Medium",
+    "description": "Trains athletes in track and field, improving technique and conditioning.",
+    "roadmap": ["Study sports science/physical education", "Gain coaching certifications", "Coach teams and individual athletes"]
+  },
+  {
+    "name": "Swimming Coach",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-10 LPA",
+    "popularity": "Medium",
+    "description": "Develops swimmers’ technique, fitness and competition strategies.",
+    "roadmap": ["Swim coaching certification", "Design progressive training plans", "Coach squads and attend competitions"]
+  },
+  {
+    "name": "Community Sports Officer",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-8 LPA",
+    "popularity": "Medium",
+    "description": "Promotes sport participation in communities and organises local programs.",
+    "roadmap": ["Degree in sports management or community development", "Work on local sports programs", "Manage outreach and partnerships"]
+  },
+  {
+    "name": "Sports Data Analyst",
+    "field": "Sports & Fitness",
+    "salary_range": "₹3-18 LPA",
+    "popularity": "Medium",
+    "description": "Analyses performance and match data to drive coaching and scouting decisions.",
+    "roadmap": ["Learn data analysis and sports metrics", "Use tools like Python/R and visualization", "Provide insights to coaches and teams"]
+  },
+  {
+    "name": "Performance Analyst",
+    "field": "Sports & Fitness",
+    "salary_range": "₹3-18 LPA",
+    "popularity": "Medium",
+    "description": "Monitors athlete performance, fatigue and recovery to optimize training.",
+    "roadmap": ["Study sports science", "Collect and analyze performance data", "Recommend training adjustments"]
+  },
+  {
+    "name": "Youth Coach",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-8 LPA",
+    "popularity": "Medium",
+    "description": "Coaches young athletes focusing on fundamentals, safety and fun.",
+    "roadmap": ["Acquire youth coaching certification", "Design age-appropriate sessions", "Build community programs and progression pathways"]
+  },
+  {
+    "name": "Sports Marketing Manager",
+    "field": "Sports & Fitness",
+    "salary_range": "₹4-20 LPA",
+    "popularity": "Medium",
+    "description": "Promotes sports teams, events and sponsorships to grow audiences and revenue.",
+    "roadmap": ["Degree in marketing or sports management", "Run campaigns and partnerships", "Secure sponsors and manage brand strategy"]
+  },
+  {
+    "name": "Sports Development Officer",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-10 LPA",
+    "popularity": "Medium",
+    "description": "Develops programs to increase participation and talent pathways in sport.",
+    "roadmap": ["Study sports development", "Work with clubs and schools", "Design long-term development programs"]
+  },
+  {
+    "name": "Sports Facilities Manager",
+    "field": "Sports & Fitness",
+    "salary_range": "₹3-15 LPA",
+    "popularity": "Medium",
+    "description": "Oversees operations, maintenance and bookings for sports venues.",
+    "roadmap": ["Learn facilities management", "Manage venue operations", "Coordinate scheduling and safety"]
+  },
+  {
+    "name": "Sports Scientist",
+    "field": "Sports & Fitness",
+    "salary_range": "₹4-22 LPA",
+    "popularity": "Medium",
+    "description": "Applies science to improve training, recovery and injury prevention.",
+    "roadmap": ["Degree in sports science", "Gain lab/field experience", "Support athletes with applied interventions"]
+  },
+  {
+    "name": "Sports Medicine Specialist",
+    "field": "Sports & Fitness",
+    "salary_range": "₹6-40 LPA",
+    "popularity": "High",
+    "description": "Treats and manages sports injuries and helps athletes return to performance safely.",
+    "roadmap": ["Medical degree (MBBS)", "Specialize in sports medicine", "Work with teams and clinics"]
+  },
+  {
+    "name": "Athlete Welfare Officer",
+    "field": "Sports & Fitness",
+    "salary_range": "₹3-15 LPA",
+    "popularity": "Medium",
+    "description": "Supports athletes’ wellbeing, safeguarding and personal development.",
+    "roadmap": ["Background in counseling or sports welfare", "Work within clubs/associations", "Implement support programs"]
+  },
+  {
+    "name": "High Performance Director",
+    "field": "Sports & Fitness",
+    "salary_range": "₹8-45 LPA",
+    "popularity": "High",
+    "description": "Leads elite performance programs, strategy and resource allocation for top-level sport.",
+    "roadmap": ["Extensive coaching and management experience", "Lead performance programs", "Manage staff and budgets"]
+  },
+  {
+    "name": "Stadium Operations Manager",
+    "field": "Sports & Fitness",
+    "salary_range": "₹4-25 LPA",
+    "popularity": "Medium",
+    "description": "Manages large venue logistics, staffing, and event operations.",
+    "roadmap": ["Experience in event or facilities management", "Coordinate large events", "Oversee operations and safety"]
+  },
+  {
+    "name": "Esports Coach",
+    "field": "Sports & Fitness",
+    "salary_range": "₹3-20 LPA",
+    "popularity": "Medium",
+    "description": "Coaches competitive gaming teams on strategy, teamwork and practice routines.",
+    "roadmap": ["Deep knowledge of esports titles", "Gain coaching experience", "Lead team development and strategy"]
+  },
+  {
+    "name": "Esports Manager",
+    "field": "Sports & Fitness",
+    "salary_range": "₹4-25 LPA",
+    "popularity": "Medium",
+    "description": "Manages esports teams, sponsorships, tournaments and player welfare.",
+    "roadmap": ["Experience in esports/business", "Manage teams and events", "Secure sponsorships and partnerships"]
+  },
+  {
+    "name": "Sports Commentator",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-20 LPA",
+    "popularity": "Medium",
+    "description": "Provides live commentary, analysis and storytelling for sporting events.",
+    "roadmap": ["Build deep sport knowledge", "Gain media/presenting experience", "Work across broadcasts and digital platforms"]
+  },
+  {
+    "name": "Talent Scout",
+    "field": "Sports & Fitness",
+    "salary_range": "₹2-15 LPA",
+    "popularity": "Medium",
+    "description": "Identifies promising athletes for clubs and talent pathways.",
+    "roadmap": ["Gain experience in talent ID", "Attend competitions and trials", "Recommend prospects to clubs"]
+  },
+  {
+    "name": "Rehabilitation Specialist",
+    "field": "Sports & Fitness",
+    "salary_range": "₹3-18 LPA",
+    "popularity": "Medium",
+    "description": "Works on athlete rehabilitation and physiotherapy for injury recovery.",
+    "roadmap": ["Physio or rehab qualification", "Specialize in sports rehab", "Work with teams/clinics on recovery plans"]
+  },
+  {
+    "name": "Sports Nutritionist",
+    "field": "Sports & Fitness",
+    "salary_range": "₹3-18 LPA",
+    "popularity": "Medium",
+    "description": "Designs nutrition plans to support athlete training, recovery and performance.",
+    "roadmap": ["Degree in nutrition/dietetics", "Gain sports-specific experience", "Consult with teams/individuals"]
+  },
+  {
+    "name": "QA Engineer (Manual)",
+    "field": "Technology & IT",
+    "salary_range": "₹2-12 LPA",
+    "popularity": "Medium",
+    "description": "Performs manual testing to find bugs and verify product behavior.",
+    "roadmap": ["Learn QA fundamentals and test case design", "Practice manual testing on apps", "Work with developers to report and reproduce issues"]
+  },
+  {
+    "name": "QA Automation Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹4-20 LPA",
+    "popularity": "High",
+    "description": "Builds automated test suites to validate software functionality and regression.",
+    "roadmap": ["Learn test automation tools (Selenium, Cypress)", "Write maintainable automated tests", "Integrate with CI/CD pipelines"]
+  },
+  {
+    "name": "SDET (Software Development Engineer in Test)",
+    "field": "Technology & IT",
+    "salary_range": "₹6-28 LPA",
+    "popularity": "High",
+    "description": "Combines development and testing skills to build test frameworks and tools.",
+    "roadmap": ["Master programming and test automation", "Design test frameworks and tools", "Collaborate on product and testing architecture"]
+  },
+  {
+    "name": "Site Reliability Engineer (SRE)",
+    "field": "Technology & IT",
+    "salary_range": "₹8-40 LPA",
+    "popularity": "High",
+    "description": "Ensures reliability, scalability and performance of production systems.",
+    "roadmap": ["Learn systems engineering and DevOps", "Implement monitoring and automation", "Manage incidents and reliability improvements"]
+  },
+  {
+    "name": "Data Visualization Specialist",
+    "field": "Technology & IT",
+    "salary_range": "₹4-25 LPA",
+    "popularity": "Medium",
+    "description": "Creates clear visual stories from data for decision-making using visualization tools.",
+    "roadmap": ["Learn visualization tools (Tableau, PowerBI, D3)", "Understand data and design principles", "Produce dashboards and reports"]
+  },
+  {
+    "name": "Data Governance Specialist",
+    "field": "Technology & IT",
+    "salary_range": "₹5-30 LPA",
+    "popularity": "Medium",
+    "description": "Defines policies and practices to ensure data quality, privacy and compliance.",
+    "roadmap": ["Understand data policies and compliance", "Implement governance frameworks", "Monitor and improve data quality"]
+  },
+  {
+    "name": "Data Architect",
+    "field": "Technology & IT",
+    "salary_range": "₹10-45 LPA",
+    "popularity": "High",
+    "description": "Designs data models, pipelines and architectures to support analytics and products.",
+    "roadmap": ["Master database and data modeling", "Design scalable data systems", "Lead data platform implementation"]
+  },
+  {
+    "name": "Data Product Manager",
+    "field": "Technology & IT",
+    "salary_range": "₹8-40 LPA",
+    "popularity": "High",
+    "description": "Defines data product strategy, bringing analytics capabilities to users and stakeholders.",
+    "roadmap": ["Learn product management and data fundamentals", "Prioritize data features and metrics", "Work with engineering and analytics teams"]
+  },
+  {
+    "name": "Statistical Modeler",
+    "field": "Technology & IT",
+    "salary_range": "₹6-30 LPA",
+    "popularity": "Medium",
+    "description": "Builds statistical models to analyze patterns and inform decisions.",
+    "roadmap": ["Study statistics and probability", "Implement models in R/Python", "Validate models and communicate results"]
+  },
+  {
+    "name": "Quantitative Analyst (Quant)",
+    "field": "Technology & IT",
+    "salary_range": "₹10-60 LPA",
+    "popularity": "High",
+    "description": "Develops mathematical models for finance, trading and risk management.",
+    "roadmap": ["Strong math/statistics background", "Learn quantitative finance techniques", "Build and backtest trading models"]
+  },
+  {
+    "name": "Generative AI Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹8-50 LPA",
+    "popularity": "High",
+    "description": "Designs and deploys generative models (text, image, audio) and applications.",
+    "roadmap": ["Learn deep learning and generative models", "Work with frameworks (PyTorch/TensorFlow)", "Deploy models responsibly and optimize inference"]
+  },
+  {
+    "name": "Applied Scientist (AI/ML)",
+    "field": "Technology & IT",
+    "salary_range": "₹10-60 LPA",
+    "popularity": "High",
+    "description": "Researches and applies machine learning methods to real-world products.",
+    "roadmap": ["Advanced study in ML/CS", "Prototype and evaluate algorithms", "Integrate solutions into production systems"]
+  },
+  {
+    "name": "Computer Vision Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹8-45 LPA",
+    "popularity": "High",
+    "description": "Builds systems to interpret images and video for automation and insight.",
+    "roadmap": ["Study image processing and deep learning", "Work with CV frameworks (OpenCV, ML libs)", "Deploy vision models in applications"]
+  },
+  {
+    "name": "NLP Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹8-45 LPA",
+    "popularity": "High",
+    "description": "Builds natural language processing models and pipelines for text understanding.",
+    "roadmap": ["Learn NLP techniques and transformers", "Process and label text data", "Train and deploy language models"]
+  },
+  {
+    "name": "AI Research Scientist",
+    "field": "Technology & IT",
+    "salary_range": "₹12-70 LPA",
+    "popularity": "High",
+    "description": "Conducts fundamental research in AI to advance models and methods.",
+    "roadmap": ["Pursue advanced degrees in ML/AI", "Publish and prototype research", "Collaborate to translate research into products"]
+  },
+  {
+    "name": "Analytics Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹6-28 LPA",
+    "popularity": "High",
+    "description": "Builds reliable analytics pipelines and transforms data for analysis.",
+    "roadmap": ["Learn ETL/ELT and SQL", "Implement data transformations", "Support analysts with clean datasets"]
+  },
+  {
+    "name": "Business Intelligence Analyst",
+    "field": "Technology & IT",
+    "salary_range": "₹4-25 LPA",
+    "popularity": "High",
+    "description": "Creates reports and dashboards to help business teams make data-driven decisions.",
+    "roadmap": ["Learn SQL and BI tools", "Develop dashboards and KPI tracking", "Communicate insights to stakeholders"]
+  },
+  {
+    "name": "MLOps Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹8-45 LPA",
+    "popularity": "High",
+    "description": "Implements ML model lifecycle—training, deployment, monitoring and CI/CD for models.",
+    "roadmap": ["Learn ML and DevOps practices", "Automate training and deployment", "Monitor and maintain model performance"]
+  },
+  {
+    "name": "Machine Learning Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹8-45 LPA",
+    "popularity": "High",
+    "description": "Designs and builds scalable machine learning systems for production.",
+    "roadmap": ["Master ML algorithms and libraries", "Engineer features and pipelines", "Deploy models and measure impact"]
+  },
+  {
+    "name": "Data Engineer",
+    "field": "Technology & IT",
+    "salary_range": "₹6-35 LPA",
+    "popularity": "High",
+    "description": "Builds data pipelines, warehouses and ensures reliable data flow for analytics.",
+    "roadmap": ["Learn data pipeline tools and SQL", "Design data warehouses and ETL/ELT", "Maintain and scale data systems"]
+  }
+]
